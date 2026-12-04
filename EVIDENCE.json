@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-engine-pii-redactor",
+ "component": "pii-redactor",
+ "description": "PII redactor: deterministic span detection and redaction",
+ "recorded_at": "2026-12-04T12:15:29.766654Z",
+ "command": "python3 -m pytest -q pii-redactor",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 14 passed in 1.22s ==============================",
+ "evidence_sha256": "4c2e72e84e77b92083f07c470c832b02d4190f6b63006ea462c530e0ccb9696d",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
